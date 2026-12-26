@@ -70,42 +70,42 @@ The global HR technology market is estimated at **$46.3B–$47.5B in 2026** (up 
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Click any star badge to view the repository's stargazers.*
+*Sorted by GitHub_Stars (descending). Click any Stars_Badge to view the repository's stargazers.*
 
-- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Fair-code self-hostable workflow automation engine featuring a 400+ app integration directory, community node registry, and embeddable iPaaS capabilities for HR and business platforms.
 
-- **[Coolify (`coollabsio/coolify`)](https://github.com/coollabsio/coolify)** [![GitHub Stars](https://img.shields.io/github/stars/coollabsio/coolify?style=social&color=white)](https://github.com/coollabsio/coolify/stargazers)  
+- **[Coolify (`coollabsio/coolify`)](https://github.com/coollabsio/coolify)** [![GitHub_Stars](https://img.shields.io/github/stars/coollabsio/coolify?style=social&color=white)](https://github.com/coollabsio/coolify/stargazers)  
   Apache-2.0 self-hostable PaaS featuring a one-click service directory of 200+ open-source business, HR, database, and analytics apps.
 
-- **[Odoo Community (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   LGPL-3.0 modular open-source business suite supported by the Odoo Community Association (OCA) with thousands of installable apps spanning HR, Payroll, Recruitment, Appraisals, and Expenses.
 
-- **[Keycloak (`keycloak/keycloak`)](https://github.com/keycloak/keycloak)** [![GitHub Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+- **[Keycloak (`keycloak/keycloak`)](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   Apache-2.0 CNCF Identity and Access Management server delivering centralized SSO app launchpads, LDAP/HRIS federation, and fine-grained RBAC across enterprise applications.
 
-- **[Nextcloud (`nextcloud/server`)](https://github.com/nextcloud/server)** [![GitHub Stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers)  
+- **[Nextcloud (`nextcloud/server`)](https://github.com/nextcloud/server)** [![GitHub_Stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers)  
   AGPL-3.0 open-source collaboration platform and App Store powering 400+ installable HR Forms, Collectives handbooks, Deck, and Talk extensions inside Nextcloud Hub.
 
-- **[Authentik (`goauthentik/authentik`)](https://github.com/goauthentik/authentik)** [![GitHub Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+- **[Authentik (`goauthentik/authentik`)](https://github.com/goauthentik/authentik)** [![GitHub_Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
   MIT-licensed open-source Identity Provider (Okta Integration Network alternative) featuring an end-user Application Portal, OIDC/SAML SSO, and SCIM 2.0 user provisioning from HRIS feeds.
 
-- **[Activepieces (`activepieces/activepieces`)](https://github.com/activepieces/activepieces)** [![GitHub Stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
+- **[Activepieces (`activepieces/activepieces`)](https://github.com/activepieces/activepieces)** [![GitHub_Stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
   MIT-licensed open-source no-code automation platform offering an extensible TypeScript "Pieces" app directory and an embeddable white-label integration marketplace for SaaS products.
 
-- **[Frappe Framework & HR (`frappe/frappe`)](https://github.com/frappe/frappe)** [![GitHub Stars](https://img.shields.io/github/stars/frappe/frappe?style=social&color=white)](https://github.com/frappe/frappe/stargazers)  
+- **[Frappe Framework & HR (`frappe/frappe`)](https://github.com/frappe/frappe)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/frappe?style=social&color=white)](https://github.com/frappe/frappe/stargazers)  
   MIT-licensed full-stack metadata-driven framework powering a modular ecosystem of plug-and-play HR and business apps (`Frappe HR`, `ERPNext`, `Frappe Helpdesk`, `India Compliance`).
 
-- **[Nango (`NangoHQ/nango`)](https://github.com/NangoHQ/nango)** [![GitHub Stars](https://img.shields.io/github/stars/NangoHQ/nango?style=social&color=white)](https://github.com/NangoHQ/nango/stargazers)  
+- **[Nango (`NangoHQ/nango`)](https://github.com/NangoHQ/nango)** [![GitHub_Stars](https://img.shields.io/github/stars/NangoHQ/nango?style=social&color=white)](https://github.com/NangoHQ/nango/stargazers)  
   Elastic-licensed open-source product integration platform enabling HR-tech SaaS teams to launch an in-app integration marketplace with managed OAuth, token refreshes, and 250+ pre-built API connectors.
 
-- **[Runtipi (`runtipi/runtipi`)](https://github.com/runtipi/runtipi)** [![GitHub Stars](https://img.shields.io/github/stars/runtipi/runtipi?style=social&color=white)](https://github.com/runtipi/runtipi/stargazers)  
+- **[Runtipi (`runtipi/runtipi`)](https://github.com/runtipi/runtipi)** [![GitHub_Stars](https://img.shields.io/github/stars/runtipi/runtipi?style=social&color=white)](https://github.com/runtipi/runtipi/stargazers)  
   GPL-3.0 modern, self-hosted personal and business cloud app store enabling one-click Docker installation, reverse-proxy SSL routing, and lifecycle updates for 250+ open-source business apps.
 
-- **[Moodle (`moodle/moodle`)](https://github.com/moodle/moodle)** [![GitHub Stars](https://img.shields.io/github/stars/moodle/moodle?style=social&color=white)](https://github.com/moodle/moodle/stargazers)  
+- **[Moodle (`moodle/moodle`)](https://github.com/moodle/moodle)** [![GitHub_Stars](https://img.shields.io/github/stars/moodle/moodle?style=social&color=white)](https://github.com/moodle/moodle/stargazers)  
   GPL-3.0 open-source Learning Management System (LMS) supported by a 2,000+ plugin directory extending workplace compliance training, certifications, and HRIS enrollment sync.
 
-- **[Panora (`panoratech/Panora`)](https://github.com/panoratech/Panora)** [![GitHub Stars](https://img.shields.io/github/stars/panoratech/Panora?style=social&color=white)](https://github.com/panoratech/Panora/stargazers)  
+- **[Panora (`panoratech/Panora`)](https://github.com/panoratech/Panora)** [![GitHub_Stars](https://img.shields.io/github/stars/panoratech/Panora?style=social&color=white)](https://github.com/panoratech/Panora/stargazers)  
   MIT-licensed open-source Unified API platform providing a single normalized REST/GraphQL schema, embedded OAuth catalog, and webhook engine across HRIS, ATS, CRM, and Accounting apps.
 
 ## ⭐ Star History
