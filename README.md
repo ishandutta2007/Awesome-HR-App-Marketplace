@@ -1,6 +1,16 @@
-# Awesome-HR-App-Marketplace
+<p align="center">
+  <img src="./assets/banner.svg" alt="Awesome HR App Marketplace Banner" />
+</p>
 
-## Top HR App Marketplace Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🚀 Awesome-HR-App-Marketplace
+
+## 🌐 Top HR App Marketplace Ecosystem
 
 
 
@@ -28,83 +38,88 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
+- [🏢 SaaS/Hosted Platforms](#-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
 
 
-## SaaS/Hosted Platforms
+## 🏢 SaaS/Hosted Platforms
+
+### 📊 Sector Overview & Market Dynamics
+
+The global HR technology market is estimated at **$46.3B–$47.5B in 2026** (up from ~$42B–$43B in 2025, with broader enterprise HCM ecosystems reaching $94B+). The sector exhibits a **hybrid market structure**: **moderately concentrated at the core HRIS/HCM layer** (where a few giants like Workday, ADP, and SAP control roughly half of enterprise share) but **highly fragmented at the app marketplace and point-solution layer**, with thousands of specialized ISVs competing for integration space inside enterprise app stores.
+
+| Platform | Description | Starting Tier Pricing | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Salesforce AppExchange](https://salesforce.com)** | Premier enterprise cloud marketplace hosting thousands of managed CRM, HR, recruiting, and workforce operations solutions built natively on the Salesforce Platform. | **$25/user/mo** (Starter Suite) | **Free Suite ($0/mo)** for limited users + **30-day free trial** (no credit card required) | **$41.5B** (FY2026 annual revenue) |
+| **[ADP Marketplace](https://adp.com)** | Enterprise HR and payroll digital storefront offering vetted partner apps, pre-built HCM connectors, and REST APIs extending ADP Workforce Now and Vantage. | **~$23/employee/mo** (Workforce Now est. base PEPM; +10–20% setup fee) | **No free tier or self-serve trial** (sales-guided demo / test drive only) | **$21.95B** (annual revenue) |
+| **[ServiceNow Store](https://servicenow.com)** | Enterprise workflow marketplace offering certified HR Service Delivery (HRSD), IT, and employee experience applications extending the Now Platform. | **~$70/fulfiller/mo** (Foundation tier est.; requesters free) | **No free tier or self-serve trial** (sales-led demo & contract required) | **$13.3B** (FY2025 annual revenue; >$15.4B TTM) |
+| **[Workday Marketplace](https://workday.com)** | Enterprise partner ecosystem and solution directory showcasing certified HCM, payroll, background-check, learning, and financial integrations built for Workday. | **~$14/employee/mo** (Core HCM est.; Adaptive Planning from $25,000/yr) | **30-day free trial** for Adaptive Planning only (no free trial for Core HCM; sales-led POC) | **$9.55B** (FY2026 annual revenue) |
+| **[HubSpot App Marketplace](https://hubspot.com)** | Business and CRM app directory featuring 1,500+ vetted integrations across recruiting, operations, customer service, and internal team workflows. | **$20/seat/mo** (Starter tier) | **Free Forever ($0/mo)** for up to **2 users** (CRM, basic deal pipelines, forms, email) | **$3.13B** (2025 annual revenue; ~$3.7B 2026E) |
+| **[Okta Integration Network (OIN)](https://okta.com)** | Cloud identity and access management catalog featuring 7,500+ pre-built SAML/OIDC SSO and SCIM 2.0 lifecycle provisioning connectors linking HRIS systems to enterprise apps. | **$6/user/mo** (Workforce Identity Starter; $1,500/yr minimum) | **30-day free trial** for Workforce Identity + free developer/integrator tier | **$2.92B** (FY annual revenue; >$3.1B TTM) |
+| **[Deel App Marketplace](https://deel.com)** | Global HR and payroll integration storefront connecting Deel employee, contractor, and EOR records with accounting (NetSuite, QuickBooks, Xero), ATS, expense, and IT provisioning apps. | **$29/employee/mo** (Global/US Payroll) / **$49/contractor/mo** (EOR from $599/mo) | **Deel HR Free ($0/mo)** for small teams/startups (no self-serve trial for paid Payroll/EOR) | **$1.5B ARR** ($17.3B valuation) |
+| **[Rippling App Shop](https://rippling.com)** | Workforce-connected app marketplace featuring 600+ pre-built integrations that automate SSO, SCIM user provisioning, role-based permissions, and HRIS data sync across SaaS tools. | **$8/employee/mo** (base platform PEPM + monthly base fee) | **No free tier or self-serve trial** (sales-guided demo & custom sandbox only) | **$1.0B+ ARR** ($16.8B valuation) |
+| **[Gusto App Directory](https://gusto.com)** | Small-to-mid-market HR and payroll integration directory connecting Gusto employee, time, and payroll records with accounting, ATS recruiting, and productivity tools. | **$49/mo base + $6/person/mo** (Simple Plan) | **No free tier or free trial** for core payroll (free account setup; occasional add-on trials) | **$1.0B+ revenue** ($9.3B valuation) |
+| **[BambooHR Marketplace](https://bamboohr.com)** | HRIS partner marketplace offering pre-built integrations for background checks, e-signatures, payroll, performance management, LMS training, and employee benefits. | **$10/employee/mo** (Core Plan; $250/mo flat min for ≤25 employees) | **No free tier or self-serve trial** (scheduled sales demo / guided evaluation window only) | **~$358M ARR** (~$1.9B valuation) |
 
 
 
-- **[Deel App Marketplace](https://deel.com)**  
+## 🛠️ Open-Source GitHub Projects
 
-  Global HR and payroll integration storefront connecting Deel employee, contractor, and EOR records with accounting (NetSuite, QuickBooks, Xero), ATS, expense, and IT provisioning apps.
+*Sorted by GitHub stars (descending). Click any star badge to view the repository's stargazers.*
 
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+  Fair-code self-hostable workflow automation engine featuring a 400+ app integration directory, community node registry, and embeddable iPaaS capabilities for HR and business platforms.
 
+- **[Coolify (`coollabsio/coolify`)](https://github.com/coollabsio/coolify)** [![GitHub Stars](https://img.shields.io/github/stars/coollabsio/coolify?style=social&color=white)](https://github.com/coollabsio/coolify/stargazers)  
+  Apache-2.0 self-hostable PaaS featuring a one-click service directory of 200+ open-source business, HR, database, and analytics apps.
 
-- **[Rippling App Shop](https://rippling.com)**  
+- **[Odoo Community (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+  LGPL-3.0 modular open-source business suite supported by the Odoo Community Association (OCA) with thousands of installable apps spanning HR, Payroll, Recruitment, Appraisals, and Expenses.
 
-  Workforce-connected app marketplace featuring 600+ pre-built integrations that automate SSO, SCIM user provisioning, role-based permissions, and HRIS data sync across SaaS tools.
+- **[Keycloak (`keycloak/keycloak`)](https://github.com/keycloak/keycloak)** [![GitHub Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+  Apache-2.0 CNCF Identity and Access Management server delivering centralized SSO app launchpads, LDAP/HRIS federation, and fine-grained RBAC across enterprise applications.
 
+- **[Nextcloud (`nextcloud/server`)](https://github.com/nextcloud/server)** [![GitHub Stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers)  
+  AGPL-3.0 open-source collaboration platform and App Store powering 400+ installable HR Forms, Collectives handbooks, Deck, and Talk extensions inside Nextcloud Hub.
 
+- **[Authentik (`goauthentik/authentik`)](https://github.com/goauthentik/authentik)** [![GitHub Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+  MIT-licensed open-source Identity Provider (Okta Integration Network alternative) featuring an end-user Application Portal, OIDC/SAML SSO, and SCIM 2.0 user provisioning from HRIS feeds.
 
-- **[ADP Marketplace](https://adp.com)**  
+- **[Activepieces (`activepieces/activepieces`)](https://github.com/activepieces/activepieces)** [![GitHub Stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
+  MIT-licensed open-source no-code automation platform offering an extensible TypeScript "Pieces" app directory and an embeddable white-label integration marketplace for SaaS products.
 
-  Enterprise HR and payroll digital storefront offering vetted partner apps, pre-built HCM connectors, and REST APIs extending ADP Workforce Now and Vantage.
+- **[Frappe Framework & HR (`frappe/frappe`)](https://github.com/frappe/frappe)** [![GitHub Stars](https://img.shields.io/github/stars/frappe/frappe?style=social&color=white)](https://github.com/frappe/frappe/stargazers)  
+  MIT-licensed full-stack metadata-driven framework powering a modular ecosystem of plug-and-play HR and business apps (`Frappe HR`, `ERPNext`, `Frappe Helpdesk`, `India Compliance`).
 
+- **[Nango (`NangoHQ/nango`)](https://github.com/NangoHQ/nango)** [![GitHub Stars](https://img.shields.io/github/stars/NangoHQ/nango?style=social&color=white)](https://github.com/NangoHQ/nango/stargazers)  
+  Elastic-licensed open-source product integration platform enabling HR-tech SaaS teams to launch an in-app integration marketplace with managed OAuth, token refreshes, and 250+ pre-built API connectors.
 
+- **[Runtipi (`runtipi/runtipi`)](https://github.com/runtipi/runtipi)** [![GitHub Stars](https://img.shields.io/github/stars/runtipi/runtipi?style=social&color=white)](https://github.com/runtipi/runtipi/stargazers)  
+  GPL-3.0 modern, self-hosted personal and business cloud app store enabling one-click Docker installation, reverse-proxy SSL routing, and lifecycle updates for 250+ open-source business apps.
 
-- **[Salesforce AppExchange](https://salesforce.com)**  
+- **[Moodle (`moodle/moodle`)](https://github.com/moodle/moodle)** [![GitHub Stars](https://img.shields.io/github/stars/moodle/moodle?style=social&color=white)](https://github.com/moodle/moodle/stargazers)  
+  GPL-3.0 open-source Learning Management System (LMS) supported by a 2,000+ plugin directory extending workplace compliance training, certifications, and HRIS enrollment sync.
 
-  Premier enterprise cloud marketplace hosting thousands of managed CRM, HR, recruiting, and workforce operations solutions built natively on the Salesforce Platform.
+- **[Panora (`panoratech/Panora`)](https://github.com/panoratech/Panora)** [![GitHub Stars](https://img.shields.io/github/stars/panoratech/Panora?style=social&color=white)](https://github.com/panoratech/Panora/stargazers)  
+  MIT-licensed open-source Unified API platform providing a single normalized REST/GraphQL schema, embedded OAuth catalog, and webhook engine across HRIS, ATS, CRM, and Accounting apps.
 
+## ⭐ Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-HR-App-Marketplace&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-HR-App-Marketplace&type=date&legend=top-left)
 
-- **[Workday Marketplace](https://workday.com)**  
+## 💖 Support
 
-  Enterprise partner ecosystem and solution directory showcasing certified HCM, payroll, background-check, learning, and financial integrations built for Workday.
+Thank you for exploring **Awesome-HR-App-Marketplace**! 🙏 If you find this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** and contribute new HR app marketplaces or open-source tools
+- 📢 **Share** it with your HR-tech and engineering network
 
-
-
-- **[Gusto App Directory](https://gusto.com)**  
-
-  Small-to-mid-market HR and payroll integration directory connecting Gusto employee, time, and payroll records with accounting, ATS recruiting, and productivity tools.
-
-
-
-- **[BambooHR Marketplace](https://bamboohr.com)**  
-
-  HRIS partner marketplace offering pre-built integrations for background checks, e-signatures, payroll, performance management, LMS training, and employee benefits.
-
-
-
-- **[Okta Integration Network (OIN)](https://okta.com)**  
-
-  Cloud identity and access management catalog featuring 7,500+ pre-built SAML/OIDC SSO and SCIM 2.0 lifecycle provisioning connectors linking HRIS systems to enterprise apps.
-
-
-
-- **[ServiceNow Store](https://servicenow.com)**  
-
-  Enterprise workflow marketplace offering certified HR Service Delivery (HRSD), IT, and employee experience applications extending the Now Platform.
-
-
-
-- **[HubSpot App Marketplace](https://hubspot.com)**  
-
-  Business and CRM app directory featuring 1,500+ vetted integrations across recruiting, operations, customer service, and internal team workflows.
-
-
-
-## Open-Source GitHub Projects
+☕ **Buy me a coffee / Sponsor:** [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
 
 
 
